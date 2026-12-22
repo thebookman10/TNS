@@ -1690,10 +1690,6 @@ pan_nationalist_rebels = {
 		}
 		modifier = {
 			factor = 0
-			country = { tag = FSA }
-		}
-		modifier = {
-			factor = 0
 			country = { has_country_flag = post_colonial_country }
 		}
 		modifier = {
@@ -2379,10 +2375,6 @@ red_shirts = {
 		modifier = {
 			factor = 1.05
 			political_reform_want = 0.15
-		}
-		modifier = {
-			factor = 0.5
-			has_country_modifier = call_to_union
 		}
 	}
  
