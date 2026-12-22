@@ -1,0 +1,34 @@
+army = {
+	name = "Army of Maharashtra"
+	location = 1297 #Bombay
+	regiment = {
+		name= "1st Aurangabad Regiment"
+		type = irregular
+		home = 1284
+	}
+
+	regiment = {
+		name= "1st Nasik Regiment"
+		type = irregular
+		home = 1298
+	}
+
+	regiment = {
+		name= "1st Poona Regiment"
+		type = cavalry
+		home = 1299
+	}
+
+	regiment = {
+		name= "1st Thana Regiment"
+		type = irregular
+		home = 3818
+	}
+
+	regiment = {
+		name= "1st Bombay Regiment"
+		type = irregular
+		home = 1297
+	}
+
+}

@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Sibir"
+	location = 1064 #Omsk
+	regiment = {
+		name= "1st Tomsk Regiment"
+		type = irregular
+		home = 1063
+	}
+
+	regiment = {
+		name= "1st Omsk Regiment"
+		type = irregular
+		home = 1064
+	}
+
+}

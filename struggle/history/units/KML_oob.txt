@@ -1,0 +1,10 @@
+army = {
+	name = "Army of Kumul Khanate"
+	location = 1600 #Urumqi
+	regiment = {
+		name= "1st Urumqi Regiment"
+		type = irregular
+		home = 1600
+	}
+
+}

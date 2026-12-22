@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Wattara"
+	location = 1898 #Kong
+	regiment = {
+		name= "1st Kong Regiment"
+		type = irregular
+		home = 1898
+	}
+
+	regiment = {
+		name= "1st Bondouku Regiment"
+		type = irregular
+		home = 1899
+	}
+
+}

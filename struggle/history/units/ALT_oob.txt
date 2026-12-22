@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Altai Republic"
+	location = 1067 #Barnaul
+	regiment = {
+		name= "1st Barnaul Regiment"
+		type = irregular
+		home = 1067
+	}
+
+	regiment = {
+		name= "1st Kuznetsk Regiment"
+		type = irregular
+		home = 2698
+	}
+
+}

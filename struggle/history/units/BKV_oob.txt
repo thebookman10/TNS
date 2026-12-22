@@ -1,0 +1,58 @@
+army = {
+	name = "Army of Dregovich"
+	location = 1016 #Bryansk
+	regiment = {
+		name= "1st Tula Regiment"
+		type = infantry
+		home = 1011
+	}
+
+	regiment = {
+		name= "2nd Tula Regiment"
+		type = infantry
+		home = 1011
+	}
+
+	regiment = {
+		name= "1st Kaluga Regiment"
+		type = cavalry
+		home = 1010
+	}
+
+	regiment = {
+		name= "1st Vyazma Regiment"
+		type = infantry
+		home = 1014
+	}
+
+	regiment = {
+		name= "1st Peremyshl Regiment"
+		type = artillery
+		home = 1015
+	}
+
+	regiment = {
+		name= "1st Bryansk Regiment"
+		type = infantry
+		home = 1016
+	}
+
+	regiment = {
+		name= "1st Smolensk Regiment"
+		type = infantry
+		home = 943
+	}
+
+	regiment = {
+		name= "2nd Smolensk Regiment"
+		type = cavalry
+		home = 943
+	}
+
+	regiment = {
+		name= "1st Oryol Regiment"
+		type = infantry
+		home = 1017
+	}
+
+}

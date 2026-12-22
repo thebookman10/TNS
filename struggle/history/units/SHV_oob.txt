@@ -1,0 +1,28 @@
+army = {
+	name = "Army of Alvuania"
+	location = 1104 #Sheki
+	regiment = {
+		name= "1st Sheki Regiment"
+		type = infantry
+		home = 1104
+	}
+
+	regiment = {
+		name= "1st Agdam Regiment"
+		type = infantry
+		home = 1106
+	}
+
+	regiment = {
+		name= "1st Shushi Regiment"
+		type = cavalry
+		home = 3288
+	}
+
+	regiment = {
+		name= "1st Ilisu Regiment"
+		type = infantry
+		home = 3290
+	}
+
+}

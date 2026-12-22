@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Kuba"
+	location = 1984 #Kananga
+	regiment = {
+		name= "1st Kananga Regiment"
+		type = irregular
+		home = 1984
+	}
+
+	regiment = {
+		name= "1st Lusambo Regiment"
+		type = irregular
+		home = 1986
+	}
+
+}

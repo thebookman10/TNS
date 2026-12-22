@@ -1,0 +1,52 @@
+army = {
+	name = "Army of Kyrgyzstan"
+	location = 1189 #Bishkek
+	regiment = {
+		name= "1st Chitral Regiment"
+		type = irregular
+		home = 1223
+	}
+
+	regiment = {
+		name= "1st Khorug Regiment"
+		type = irregular
+		home = 1208
+	}
+
+	regiment = {
+		name= "1st Karimabad Regiment"
+		type = cavalry
+		home = 3381
+	}
+
+	regiment = {
+		name= "1st Kokand Regiment"
+		type = irregular
+		home = 1202
+	}
+
+	regiment = {
+		name= "1st Osh Regiment"
+		type = irregular
+		home = 1203
+	}
+
+	regiment = {
+		name= "1st Bishkek Regiment"
+		type = cavalry
+		home = 1189
+	}
+
+	regiment = {
+		name= "1st Naryn Regiment"
+		type = irregular
+		home = 1190
+	}
+
+	regiment = {
+		name= "1st Kyzylsu Regiment"
+		type = irregular
+		home = 3423
+	}
+
+}

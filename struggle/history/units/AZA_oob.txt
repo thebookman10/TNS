@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Azande"
+	location = 1998 #Baramo
+	regiment = {
+		name= "1st Mungbane Regiment"
+		type = irregular
+		home = 1997
+	}
+
+	regiment = {
+		name= "1st Baramo Regiment"
+		type = irregular
+		home = 1998
+	}
+
+}

@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Perm"
+	location = 1026 #Perm
+	regiment = {
+		name= "1st Perm Regiment"
+		type = irregular
+		home = 1026
+	}
+
+	regiment = {
+		name= "1st Hotin Regiment"
+		type = irregular
+		home = 3540
+	}
+
+}

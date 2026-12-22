@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Russia"
+	location = 1020 #Nizhni Novgorod
+	regiment = {
+		name= "1st Nizhni Novgorod Regiment"
+		type = infantry
+		home = 1020
+	}
+
+	regiment = {
+		name= "2nd Nizhni Novgorod Regiment"
+		type = infantry
+		home = 1020
+	}
+
+}

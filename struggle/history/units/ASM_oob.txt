@@ -1,0 +1,34 @@
+army = {
+	name = "Army of Assam"
+	location = 1258 #Gauhati
+	regiment = {
+		name= "1st Roshnabad Regiment"
+		type = irregular
+		home = 3799
+	}
+
+	regiment = {
+		name= "1st Chittagong Regiment"
+		type = irregular
+		home = 1257
+	}
+
+	regiment = {
+		name= "1st Chakma Regiment"
+		type = cavalry
+		home = 3835
+	}
+
+	regiment = {
+		name= "1st Gauhati Regiment"
+		type = irregular
+		home = 1258
+	}
+
+	regiment = {
+		name= "1st Dibrugarh Regiment"
+		type = irregular
+		home = 1260
+	}
+
+}

@@ -5,6 +5,7 @@ government = colonial_company
 plurality = 0.0
 nationalvalue = nv_tradition
 literacy = 0.02
+oob = "XIN_oob.txt"
 
 slavery = yes_slavery
 upper_house_composition = appointed

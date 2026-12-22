@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Loango"
+	location = 2624 #Loango
+	regiment = {
+		name= "1st Nkuna Regiment"
+		type = irregular
+		home = 1977
+	}
+
+	regiment = {
+		name= "1st Loango Regiment"
+		type = irregular
+		home = 2624
+	}
+
+}

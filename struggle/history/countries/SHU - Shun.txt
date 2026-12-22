@@ -5,6 +5,7 @@ government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_tradition
 literacy = 0.03
+oob = "SHU_oob.txt"
 
 # Political reforms
 slavery = no_slavery

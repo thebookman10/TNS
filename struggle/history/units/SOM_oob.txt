@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Somaliland"
+	location = 1866 #Bale
+	regiment = {
+		name= "1st Bale Regiment"
+		type = irregular
+		home = 1866
+	}
+
+	regiment = {
+		name= "1st Ogaden Regiment"
+		type = irregular
+		home = 1867
+	}
+
+}

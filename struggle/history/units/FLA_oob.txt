@@ -1,0 +1,81 @@
+army = {
+	name = "1st Army of Flanders"
+	location = 399 #Lille
+	regiment = {
+		name= "1st Brugge Regiment"
+		type = infantry
+		home = 388
+	}
+
+	regiment = {
+		name= "1st Gent Regiment"
+		type = infantry
+		home = 389
+	}
+
+	regiment = {
+		name= "2nd Gent Regiment"
+		type = cavalry
+		home = 389
+	}
+
+	regiment = {
+		name= "1st Tournai Regiment"
+		type = infantry
+		home = 393
+	}
+
+	regiment = {
+		name= "1st Lille Regiment"
+		type = artillery
+		home = 399
+	}
+
+	regiment = {
+		name= "2nd Lille Regiment"
+		type = infantry
+		home = 399
+	}
+
+}
+
+army = {
+	name = "2nd Army of Flanders"
+	location = 399 #Lille
+	regiment = {
+		name= "3rd Lille Regiment"
+		type = infantry
+		home = 399
+	}
+
+	regiment = {
+		name= "1st Dunkerque Regiment"
+		type = infantry
+		home = 400
+	}
+
+	regiment = {
+		name= "2nd Dunkerque Regiment"
+		type = cavalry
+		home = 400
+	}
+
+	regiment = {
+		name= "1st Arras Regiment"
+		type = infantry
+		home = 401
+	}
+
+	regiment = {
+		name= "1st Kales Regiment"
+		type = artillery
+		home = 3369
+	}
+
+	regiment = {
+		name= "2nd Kales Regiment"
+		type = infantry
+		home = 3369
+	}
+
+}

@@ -6,6 +6,7 @@ plurality = 0.0
 nationalvalue = nv_liberty
 literacy = 0.13
 civilized = yes
+oob = "GLC_oob.txt"
 is_releasable_vassal = no
 
 # Political reforms

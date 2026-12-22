@@ -6,6 +6,7 @@ plurality = 0.02
 nationalvalue = nv_order
 literacy = 0.15
 civilized = yes
+oob = "DON_oob.txt"
 
 # Political reforms
 slavery = no_slavery

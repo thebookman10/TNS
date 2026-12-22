@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Serkland"
+	location = 2078 #Otjomuise
+	regiment = {
+		name= "1st Otjomuise Regiment"
+		type = infantry
+		home = 2078
+	}
+
+	regiment = {
+		name= "1st Otjozondjii Regiment"
+		type = infantry
+		home = 2079
+	}
+
+}

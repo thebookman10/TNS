@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Belkania"
+	location = 3559 #Toropets
+	regiment = {
+		name= "1st Rzhev Regiment"
+		type = infantry
+		home = 999
+	}
+
+	regiment = {
+		name= "1st Toropets Regiment"
+		type = infantry
+		home = 3559
+	}
+
+}

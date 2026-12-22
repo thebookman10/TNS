@@ -1,0 +1,259 @@
+army = {
+	name = "1st Army of The Great Shun"
+	location = 1477 #Taiping
+	regiment = {
+		name= "1st Luzhou Regiment"
+		type = irregular
+		home = 1474
+	}
+
+	regiment = {
+		name= "1st Taiping Regiment"
+		type = irregular
+		home = 1477
+	}
+
+	regiment = {
+		name= "1st Lanzhou Regiment"
+		type = cavalry
+		home = 1490
+	}
+
+	regiment = {
+		name= "1st Pingliang Regiment"
+		type = irregular
+		home = 1492
+	}
+
+	regiment = {
+		name= "1st Kaifeng Regiment"
+		type = irregular
+		home = 1508
+	}
+
+	regiment = {
+		name= "1st Guide Regiment"
+		type = cavalry
+		home = 1509
+	}
+
+	regiment = {
+		name= "1st Chenzhou Regiment"
+		type = irregular
+		home = 1512
+	}
+
+	regiment = {
+		name= "1st Runing Regiment"
+		type = irregular
+		home = 1514
+	}
+
+	regiment = {
+		name= "1st Luoyang Regiment"
+		type = cavalry
+		home = 1510
+	}
+
+	regiment = {
+		name= "1st Zhengzhou Regiment"
+		type = irregular
+		home = 1511
+	}
+
+}
+
+army = {
+	name = "2nd Army of The Great Shun"
+	location = 1540 #Nantong
+	regiment = {
+		name= "1st Nanyang Regiment"
+		type = irregular
+		home = 1513
+	}
+
+	regiment = {
+		name= "1st Weihui Regiment"
+		type = irregular
+		home = 1515
+	}
+
+	regiment = {
+		name= "1st Anlu Regiment"
+		type = cavalry
+		home = 1519
+	}
+
+	regiment = {
+		name= "1st Jingzhou Regiment"
+		type = irregular
+		home = 1520
+	}
+
+	regiment = {
+		name= "1st Shinan Regiment"
+		type = irregular
+		home = 1521
+	}
+
+	regiment = {
+		name= "1st Xiangyang Regiment"
+		type = cavalry
+		home = 1523
+	}
+
+	regiment = {
+		name= "1st Huaian Regiment"
+		type = irregular
+		home = 1536
+	}
+
+	regiment = {
+		name= "1st Nantong Regiment"
+		type = irregular
+		home = 1540
+	}
+
+	regiment = {
+		name= "1st Tongzhou Regiment"
+		type = cavalry
+		home = 1541
+	}
+
+	regiment = {
+		name= "1st Xuzhou Regiment"
+		type = irregular
+		home = 1542
+	}
+
+}
+
+army = {
+	name = "3rd Army of The Great Shun"
+	location = 1559 #Xian
+	regiment = {
+		name= "1st Yangzhou Regiment"
+		type = irregular
+		home = 1543
+	}
+
+	regiment = {
+		name= "1st Xian Regiment"
+		type = irregular
+		home = 1559
+	}
+
+	regiment = {
+		name= "1st Hanzhong Regiment"
+		type = cavalry
+		home = 1562
+	}
+
+	regiment = {
+		name= "1st Jinan Regiment"
+		type = irregular
+		home = 1563
+	}
+
+	regiment = {
+		name= "1st Caozhou Regiment"
+		type = irregular
+		home = 1564
+	}
+
+	regiment = {
+		name= "1st Taian Regiment"
+		type = cavalry
+		home = 1568
+	}
+
+	regiment = {
+		name= "1st Yizhou Regiment"
+		type = irregular
+		home = 1571
+	}
+
+	regiment = {
+		name= "1st Qingzhou Regiment"
+		type = irregular
+		home = 1567
+	}
+
+	regiment = {
+		name= "1st Wuding Regiment"
+		type = cavalry
+		home = 1570
+	}
+
+	regiment = {
+		name= "1st Fenzhou Regiment"
+		type = irregular
+		home = 1573
+	}
+
+}
+
+army = {
+	name = "4th Army of The Great Shun"
+	location = 1579 #Baotung
+	regiment = {
+		name= "1st Luan Regiment"
+		type = irregular
+		home = 1574
+	}
+
+	regiment = {
+		name= "1st Pingyang Regiment"
+		type = irregular
+		home = 1575
+	}
+
+	regiment = {
+		name= "1st Baotung Regiment"
+		type = cavalry
+		home = 1579
+	}
+
+	regiment = {
+		name= "1st Kuizhou Regiment"
+		type = irregular
+		home = 1581
+	}
+
+	regiment = {
+		name= "1st Shunqing Regiment"
+		type = irregular
+		home = 1583
+	}
+
+	regiment = {
+		name= "1st Baoding Regiment"
+		type = cavalry
+		home = 1612
+	}
+
+	regiment = {
+		name= "1st Daming Regiment"
+		type = irregular
+		home = 1614
+	}
+
+	regiment = {
+		name= "1st Jizhou Regiment"
+		type = irregular
+		home = 1615
+	}
+
+	regiment = {
+		name= "1st Chengde Regiment"
+		type = cavalry
+		home = 1613
+	}
+
+	regiment = {
+		name= "1st Peking Regiment"
+		type = irregular
+		home = 1616
+	}
+
+}

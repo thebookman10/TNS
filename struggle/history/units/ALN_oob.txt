@@ -1,0 +1,81 @@
+army = {
+	name = "1st Army of Alania"
+	location = 1056 #Pyatigorsk
+	regiment = {
+		name= "1st Grozny Regiment"
+		type = irregular
+		home = 1055
+	}
+
+	regiment = {
+		name= "1st Gümse Regiment"
+		type = irregular
+		home = 3295
+	}
+
+	regiment = {
+		name= "1st Näsare Regiment"
+		type = cavalry
+		home = 3310
+	}
+
+	regiment = {
+		name= "1st Pyatigorsk Regiment"
+		type = irregular
+		home = 1056
+	}
+
+	regiment = {
+		name= "1st Stavropol Regiment"
+		type = irregular
+		home = 1050
+	}
+
+	regiment = {
+		name= "1st Besleney Regiment"
+		type = cavalry
+		home = 3314
+	}
+
+}
+
+army = {
+	name = "2nd Army of Alania"
+	location = 1049 #Novorossiysk
+	regiment = {
+		name= "1st Astrakhan Regiment"
+		type = irregular
+		home = 1036
+	}
+
+	regiment = {
+		name= "1st Tsaritsyn Regiment"
+		type = irregular
+		home = 1039
+	}
+
+	regiment = {
+		name= "1st Zarevka Regiment"
+		type = cavalry
+		home = 1040
+	}
+
+	regiment = {
+		name= "1st Novorossiysk Regiment"
+		type = irregular
+		home = 1049
+	}
+
+	regiment = {
+		name= "1st Abadzekh Regiment"
+		type = irregular
+		home = 3315
+	}
+
+	regiment = {
+		name= "1st Migolinskaya Regiment"
+		type = cavalry
+		home = 1045
+	}
+
+}

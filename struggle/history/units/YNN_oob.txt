@@ -1,0 +1,22 @@
+army = {
+	name = "Army of Yunnan Clique"
+	location = 1602 #Dali
+	regiment = {
+		name= "1st Yibin Regiment"
+		type = irregular
+		home = 1585
+	}
+
+	regiment = {
+		name= "2nd Yibin Regiment"
+		type = irregular
+		home = 1585
+	}
+
+	regiment = {
+		name= "1st Dali Regiment"
+		type = cavalry
+		home = 1602
+	}
+
+}

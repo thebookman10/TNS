@@ -1,0 +1,52 @@
+army = {
+	name = "Army of Sichuan"
+	location = 1578 #Chengdu
+	regiment = {
+		name= "1st Chengdu Regiment"
+		type = irregular
+		home = 1578
+	}
+
+	regiment = {
+		name= "1st Jiading Regiment"
+		type = irregular
+		home = 1580
+	}
+
+	regiment = {
+		name= "1st Longan Regiment"
+		type = cavalry
+		home = 1582
+	}
+
+	regiment = {
+		name= "1st Tongchuan Regiment"
+		type = irregular
+		home = 1584
+	}
+
+	regiment = {
+		name= "1st Yazhou Regiment"
+		type = irregular
+		home = 1586
+	}
+
+	regiment = {
+		name= "1st Drango Regiment"
+		type = cavalry
+		home = 3696
+	}
+
+	regiment = {
+		name= "1st Chuosijia Regiment"
+		type = irregular
+		home = 3698
+	}
+
+	regiment = {
+		name= "1st Suomo Regiment"
+		type = irregular
+		home = 3700
+	}
+
+}

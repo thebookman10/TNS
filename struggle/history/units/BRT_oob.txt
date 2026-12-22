@@ -1,3 +1,20 @@
+army = {
+	name = "Army of Brythonia"
+	location = 421 #St Brieuc
+	regiment = {
+		name= "1st St Brieuc Regiment"
+		type = infantry
+		home = 421
+	}
+
+	regiment = {
+		name= "1st Vannes Regiment"
+		type = infantry
+		home = 422
+	}
+
+}
+
 leader = {
 	name = "Andrev Morphred"
 	date = 1828.1.1

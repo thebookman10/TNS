@@ -1,0 +1,28 @@
+army = {
+	name = "Army of Dasibaria"
+	location = 1804 #Bandiagara
+	regiment = {
+		name= "1st Bamako Regiment"
+		type = irregular
+		home = 1794
+	}
+
+	regiment = {
+		name= "1st Bandiagara Regiment"
+		type = irregular
+		home = 1804
+	}
+
+	regiment = {
+		name= "1st Gabu Regiment"
+		type = cavalry
+		home = 1878
+	}
+
+	regiment = {
+		name= "1st Timbo Regiment"
+		type = irregular
+		home = 1880
+	}
+
+}

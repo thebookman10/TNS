@@ -1,0 +1,22 @@
+army = {
+	name = "Army of Turkmenistan"
+	location = 3445 #Sarakhs
+	regiment = {
+		name= "1st Sarakhs Regiment"
+		type = irregular
+		home = 3445
+	}
+
+	regiment = {
+		name= "1st Merv Regiment"
+		type = irregular
+		home = 686
+	}
+
+	regiment = {
+		name= "1st Kara-Kum Regiment"
+		type = cavalry
+		home = 3434
+	}
+
+}

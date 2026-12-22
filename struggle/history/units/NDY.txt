@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Normandy"
+	location = 415 #Rouen
+	regiment = {
+		name= "1st Rouen Regiment"
+		type = infantry
+		home = 415
+	}
+
+	regiment = {
+		name= "1st Évreux Regiment"
+		type = infantry
+		home = 416
+	}
+
+}

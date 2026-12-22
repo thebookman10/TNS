@@ -1,4 +1,50 @@
+army = {
+	name = "Army of Algeria"
+	location = 1707 #Mascara
+	regiment = {
+		name= "1st Medea Regiment"
+		type = infantry
+		home = 1703
+	}
+
+	regiment = {
+		name= "1st Oran Regiment"
+		type = infantry
+		home = 1704
+	}
+
+	regiment = {
+		name= "1st Tlemcen Regiment"
+		type = cavalry
+		home = 1705
+	}
+
+	regiment = {
+		name= "1st Mascara Regiment"
+		type = infantry
+		home = 1707
+	}
+
+	regiment = {
+		name= "1st Laghwat Regiment"
+		type = artillery
+		home = 1713
+	}
+
+	regiment = {
+		name= "1st Naama Regiment"
+		type = infantry
+		home = 1715
+	}
+
+	regiment = {
+		name= "1st Algiers Regiment"
+		type = infantry
+		home = 1700
+	}
+
+}
+
 FRA = {
 	value = -150
 }
-

@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Lupang"
+	location = 1455 #Manila
+	regiment = {
+		name= "1st Manila Regiment"
+		type = irregular
+		home = 1455
+	}
+
+	regiment = {
+		name= "2nd Manila Regiment"
+		type = irregular
+		home = 1455
+	}
+
+}

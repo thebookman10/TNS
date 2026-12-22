@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Basque Country"
+	location = 457 #Foix
+	regiment = {
+		name= "1st Foix Regiment"
+		type = infantry
+		home = 457
+	}
+
+	regiment = {
+		name= "1st Pau Regiment"
+		type = infantry
+		home = 460
+	}
+
+}

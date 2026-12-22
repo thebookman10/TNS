@@ -1,0 +1,46 @@
+army = {
+	name = "Army of Cossack Republic"
+	location = 3534 #Michurinsk
+	regiment = {
+		name= "1st Tambov Regiment"
+		type = infantry
+		home = 1025
+	}
+
+	regiment = {
+		name= "2nd Tambov Regiment"
+		type = infantry
+		home = 1025
+	}
+
+	regiment = {
+		name= "1st Vožnæ Regiment"
+		type = cavalry
+		home = 3532
+	}
+
+	regiment = {
+		name= "1st Michurinsk Regiment"
+		type = infantry
+		home = 3534
+	}
+
+	regiment = {
+		name= "2nd Michurinsk Regiment"
+		type = artillery
+		home = 3534
+	}
+
+	regiment = {
+		name= "1st Voronezh Regiment"
+		type = infantry
+		home = 1019
+	}
+
+	regiment = {
+		name= "1st Liptsek Regiment"
+		type = infantry
+		home = 3550
+	}
+
+}

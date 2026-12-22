@@ -1,0 +1,28 @@
+army = {
+	name = "Army of Assyria"
+	location = 923 #Mosul
+	regiment = {
+		name= "1st Mosul Regiment"
+		type = infantry
+		home = 923
+	}
+
+	regiment = {
+		name= "2nd Mosul Regiment"
+		type = infantry
+		home = 923
+	}
+
+	regiment = {
+		name= "1st Tel Afer Regiment"
+		type = cavalry
+		home = 3807
+	}
+
+	regiment = {
+		name= "1st Sinjar Regiment"
+		type = infantry
+		home = 3460
+	}
+
+}

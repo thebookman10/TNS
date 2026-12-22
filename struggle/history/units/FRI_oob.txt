@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Frisia"
+	location = 385 #Leeuwarden
+	regiment = {
+		name= "1st Groningen Regiment"
+		type = infantry
+		home = 383
+	}
+
+	regiment = {
+		name= "1st Leeuwarden Regiment"
+		type = infantry
+		home = 385
+	}
+
+}

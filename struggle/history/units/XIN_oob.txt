@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Xinjiang Clique"
+	location = 3341 #Yarkent
+	regiment = {
+		name= "1st Yarkent Regiment"
+		type = irregular
+		home = 3341
+	}
+
+	regiment = {
+		name= "1st Chilas Regiment"
+		type = irregular
+		home = 3759
+	}
+
+}
