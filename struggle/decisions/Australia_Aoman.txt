@@ -46,7 +46,7 @@ political_decisions = {
 				   1560 = { empty = yes }
 			
 			NOT = {
-				has_country_flag = colonizng_papua_ama 
+				has_country_flag = colonizing_papua_ama 
 				
 			}
 		}
