@@ -219,7 +219,7 @@ navy = {
 
 navy = {
 	name = "Koninklijke NI Marine"
-	location = 1413 #Batavia
+	location = 375 #Amsterdam
 	ship = {
 		name= "Admiraal de Ruyter"
 		type = manowar
@@ -258,7 +258,7 @@ navy = {
 
 navy = {
 	name = "Koninklijke WI Marine"
-	location = 2234 #Curacao
+	location = 375 #Amsterdam
 
 	ship = {
 		name= "Admiraal Generaal"

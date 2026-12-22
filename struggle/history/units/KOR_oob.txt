@@ -236,7 +236,7 @@ navy = {
 
 navy = {
 	name = "Chinese Fleet"
-	location = 1481
+	location = 1632 #Pusan
 	ship = {
 		name= "1st Transport Flotilla"
 		type = clipper_transport
