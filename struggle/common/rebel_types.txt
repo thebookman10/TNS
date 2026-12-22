@@ -1292,8 +1292,8 @@ nationalist_rebels = {
 		modifier = {
 			factor = 0.25
 			OR = {
-				has_country_flag = dungan_rebellion
-				has_country_flag = panthay_rebellion
+				has_global_flag = dungan_rebellion
+				has_global_flag = panthay_rebellion
 			}
 		}
 		modifier = {

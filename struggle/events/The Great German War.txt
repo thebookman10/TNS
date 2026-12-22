@@ -425,7 +425,7 @@ country_event = {
 	trigger = {
 		tag = WES
 		war = no
-		has_country_flag = the_great_german_war
+		has_global_flag = the_great_german_war
 		SGF = { has_recently_lost_war = yes }
 		NOT = {
 		  	has_global_flag = thuringen_is_allemani

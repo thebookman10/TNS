@@ -25,7 +25,7 @@ core_urelia_gco = {
 	core_urelia_remaining_gco = {
 		potential = {
 			tag = GCO
-			NOT = { has_country_flag = core_urelia_gco }
+			NOT = { has_country_flag = core_urelia_remaining_gco }
 			VOP = { ai = yes }
 			has_country_flag = core_urelia_gco
 		}

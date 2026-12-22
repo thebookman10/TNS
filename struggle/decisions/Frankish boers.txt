@@ -21,8 +21,7 @@ potential = {
 	any_country = {
 				limit = {
 				   NOT = { tag = THIS }
-					tag = ZOU
-					tag = TRN
+					OR = { tag = ZOU tag = TRN }
 				}
 				annex_to = THIS
 			}

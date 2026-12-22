@@ -150,7 +150,7 @@ country_event = {
 		tag = HAN
 			has_country_flag = han_constitution_revoked
 		NOT = { has_global_flag = die_goettinger_sieben }
-		NOT = { has_global_flag = die_goettinger_sieben_approve }
+		NOT = { has_country_flag = die_goettinger_sieben_approve }
 
 
 	}
@@ -1110,7 +1110,7 @@ country_event = {
 
 	trigger = {
 		has_global_flag = heines_wintermaerchen 
-		has_country_flag = dombau_beginn
+		has_global_flag = dombau_beginn
 		NOT = { has_country_flag = heines_mocking }
  		NOT = { has_global_flag = cologne_cathedral_build }               
 	}
