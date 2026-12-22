@@ -40,10 +40,8 @@ country_event = {
 		}
 		NOT = { has_country_modifier = great_war }
 		NOT = { has_country_flag = in_great_war }
-		any_greater_power = {
-			war_with = THIS
-			has_country_flag = in_great_war
-		}
+		great_wars_enabled = yes
+		any_greater_power = { war_with = THIS }
 	}
 
 	mean_time_to_happen = {
