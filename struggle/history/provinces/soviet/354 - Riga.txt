@@ -19,4 +19,4 @@ state_building = {
 		upgrade = yes
 	} 
 }
-add_core = EST`
+add_core = EST
