@@ -5,7 +5,7 @@ hoju_embassy = {
 		
 		potential = {
 			tag = KOR
-			NOT = { has_country_flag = hoju_embassy }
+			NOT = { has_global_flag = hoju_embassy }
 			is_greater_power = yes
 			exists = HOJ
 			has_global_flag = another_korean_nation
