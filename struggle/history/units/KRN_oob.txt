@@ -1,0 +1,81 @@
+army = {
+	name = "1st Army of Chola"
+	location = 1304 #Madras
+	regiment = {
+		name= "1st Madras Regiment"
+		type = irregular
+		home = 1304
+	}
+
+	regiment = {
+		name= "1st Chengalpattu Regiment"
+		type = irregular
+		home = 3772
+	}
+
+	regiment = {
+		name= "1st Vizagapatnam Regiment"
+		type = cavalry
+		home = 1305
+	}
+
+	regiment = {
+		name= "1st Masulipatnam Regiment"
+		type = irregular
+		home = 1306
+	}
+
+	regiment = {
+		name= "1st Nellore Regiment"
+		type = irregular
+		home = 1307
+	}
+
+	regiment = {
+		name= "1st Tanjore Regiment"
+		type = cavalry
+		home = 1309
+	}
+
+}
+
+army = {
+	name = "2nd Army of Chola"
+	location = 1319 #Trivandrum
+	regiment = {
+		name= "1st Madurai Regiment"
+		type = irregular
+		home = 1310
+	}
+
+	regiment = {
+		name= "1st Coimbatore Regiment"
+		type = irregular
+		home = 1311
+	}
+
+	regiment = {
+		name= "1st Mysore Regiment"
+		type = cavalry
+		home = 1314
+	}
+
+	regiment = {
+		name= "1st Calicut Regiment"
+		type = irregular
+		home = 1317
+	}
+
+	regiment = {
+		name= "1st Cochin Regiment"
+		type = irregular
+		home = 1318
+	}
+
+	regiment = {
+		name= "1st Trivandrum Regiment"
+		type = cavalry
+		home = 1319
+	}
+
+}

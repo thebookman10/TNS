@@ -1,0 +1,259 @@
+army = {
+	name = "1st Army of The Great Ming"
+	location = 1493 #Canton
+	regiment = {
+		name= "1st Anqing Regiment"
+		type = irregular
+		home = 1470
+	}
+
+	regiment = {
+		name= "1st Chizhou Regiment"
+		type = irregular
+		home = 1471
+	}
+
+	regiment = {
+		name= "1st Huizhou Regiment"
+		type = cavalry
+		home = 1473
+	}
+
+	regiment = {
+		name= "1st Ningguo Regiment"
+		type = irregular
+		home = 1475
+	}
+
+	regiment = {
+		name= "1st Fuzhou Regiment"
+		type = irregular
+		home = 1482
+	}
+
+	regiment = {
+		name= "1st Jianning Regiment"
+		type = cavalry
+		home = 1483
+	}
+
+	regiment = {
+		name= "1st Quanzhou Regiment"
+		type = irregular
+		home = 1484
+	}
+
+	regiment = {
+		name= "1st Tingzhou Regiment"
+		type = irregular
+		home = 1486
+	}
+
+	regiment = {
+		name= "1st Zhangzhou Regiment"
+		type = cavalry
+		home = 1487
+	}
+
+	regiment = {
+		name= "1st Canton Regiment"
+		type = irregular
+		home = 1493
+	}
+
+}
+
+army = {
+	name = "2nd Army of The Great Ming"
+	location = 1507 #Zhenyuan
+	regiment = {
+		name= "1st Chaozhou Regiment"
+		type = irregular
+		home = 1494
+	}
+
+	regiment = {
+		name= "1st Huizhou Regiment"
+		type = irregular
+		home = 1497
+	}
+
+	regiment = {
+		name= "1st Guiyang Regiment"
+		type = cavalry
+		home = 1505
+	}
+
+	regiment = {
+		name= "1st Anshun Regiment"
+		type = irregular
+		home = 1506
+	}
+
+	regiment = {
+		name= "1st Zhenyuan Regiment"
+		type = irregular
+		home = 1507
+	}
+
+	regiment = {
+		name= "1st Chongqing Regiment"
+		type = cavalry
+		home = 1577
+	}
+
+	regiment = {
+		name= "1st Hanyang Regiment"
+		type = irregular
+		home = 1516
+	}
+
+	regiment = {
+		name= "1st Dean Regiment"
+		type = irregular
+		home = 1517
+	}
+
+	regiment = {
+		name= "1st Huangzhou Regiment"
+		type = cavalry
+		home = 1518
+	}
+
+	regiment = {
+		name= "1st Wuchang Regiment"
+		type = irregular
+		home = 1522
+	}
+
+}
+
+army = {
+	name = "3rd Army of The Great Ming"
+	location = 1526 #Baoqing
+	regiment = {
+		name= "1st Changsha Regiment"
+		type = irregular
+		home = 1524
+	}
+
+	regiment = {
+		name= "1st Changde Regiment"
+		type = irregular
+		home = 1525
+	}
+
+	regiment = {
+		name= "1st Baoqing Regiment"
+		type = cavalry
+		home = 1526
+	}
+
+	regiment = {
+		name= "1st Yongshun Regiment"
+		type = irregular
+		home = 1529
+	}
+
+	regiment = {
+		name= "1st Shaozhou Regiment"
+		type = irregular
+		home = 1500
+	}
+
+	regiment = {
+		name= "1st Hengzhou Regiment"
+		type = cavalry
+		home = 1527
+	}
+
+	regiment = {
+		name= "1st Yongzhou Regiment"
+		type = irregular
+		home = 1530
+	}
+
+	regiment = {
+		name= "1st Nanchang Regiment"
+		type = irregular
+		home = 1545
+	}
+
+	regiment = {
+		name= "1st Guangxin Regiment"
+		type = cavalry
+		home = 1546
+	}
+
+	regiment = {
+		name= "1st Jiujiang Regiment"
+		type = irregular
+		home = 1549
+	}
+
+}
+
+army = {
+	name = "4th Army of The Great Ming"
+	location = 1547 #Jian
+	regiment = {
+		name= "1st Raozhou Regiment"
+		type = irregular
+		home = 1551
+	}
+
+	regiment = {
+		name= "1st Jian Regiment"
+		type = irregular
+		home = 1547
+	}
+
+	regiment = {
+		name= "1st Jianchang Regiment"
+		type = cavalry
+		home = 1548
+	}
+
+	regiment = {
+		name= "1st Ganzhou Regiment"
+		type = irregular
+		home = 1550
+	}
+
+	regiment = {
+		name= "1st Hangzhou Regiment"
+		type = irregular
+		home = 1604
+	}
+
+	regiment = {
+		name= "1st Ningbo Regiment"
+		type = cavalry
+		home = 1608
+	}
+
+	regiment = {
+		name= "1st Changzhou Regiment"
+		type = irregular
+		home = 1537
+	}
+
+	regiment = {
+		name= "1st Suzhou Regiment"
+		type = irregular
+		home = 1539
+	}
+
+	regiment = {
+		name= "1st Zhenjiang Regiment"
+		type = cavalry
+		home = 1544
+	}
+
+	regiment = {
+		name= "1st Nanjing Regiment"
+		type = irregular
+		home = 2221
+	}
+
+}

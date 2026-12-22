@@ -8,6 +8,7 @@ government = absolute_monarchy
 plurality = 5.0
 nationalvalue = nv_tradition
 literacy = 0.07
+oob = "ETH_oob.txt"
 is_releasable_vassal = no
 
 slavery = yes_slavery

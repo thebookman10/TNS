@@ -6,6 +6,7 @@ plurality = 0.57
 nationalvalue = nv_order
 literacy = 0.40
 civilized = no
+oob = "AMG_oob.txt"
 prestige = 6
 
 # Political reforms

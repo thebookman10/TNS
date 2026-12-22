@@ -1,0 +1,28 @@
+army = {
+	name = "Army of Franconia"
+	location = 595 #Nürnberg
+	regiment = {
+		name= "1st Nürnberg Regiment"
+		type = infantry
+		home = 595
+	}
+
+	regiment = {
+		name= "1st Würzburg Regiment"
+		type = infantry
+		home = 597
+	}
+
+	regiment = {
+		name= "1st Schweinfurt Regiment"
+		type = cavalry
+		home = 3679
+	}
+
+	regiment = {
+		name= "1st Darmstadt Regiment"
+		type = infantry
+		home = 2560
+	}
+
+}

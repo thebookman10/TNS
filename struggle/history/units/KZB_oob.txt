@@ -1,0 +1,10 @@
+army = {
+	name = "Army of Kazembe"
+	location = 2016 #Mpika
+	regiment = {
+		name= "1st Mpika Regiment"
+		type = irregular
+		home = 2016
+	}
+
+}

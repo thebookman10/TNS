@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Uulyn Khaant Uls"
+	location = 104 #Albuquerque
+	regiment = {
+		name= "1st Albuquerque Regiment"
+		type = irregular
+		home = 104
+	}
+
+	regiment = {
+		name= "1st Oregon City Regiment"
+		type = irregular
+		home = 81
+	}
+
+}

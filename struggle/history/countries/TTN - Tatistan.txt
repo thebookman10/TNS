@@ -9,6 +9,7 @@ nationalvalue = nv_tradition
 literacy = 0.6
 non_state_culture_literacy = 0.01
 civilized = no
+oob = "TTN_oob.txt"
 
 # Political reforms
 slavery = yes_slavery

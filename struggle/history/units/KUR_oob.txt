@@ -1,0 +1,28 @@
+army = {
+	name = "Army of Kursk"
+	location = 977 #Kursk
+	regiment = {
+		name= "1st Poltava Regiment"
+		type = infantry
+		home = 963
+	}
+
+	regiment = {
+		name= "1st Kharkiv Regiment"
+		type = infantry
+		home = 978
+	}
+
+	regiment = {
+		name= "1st Kursk Regiment"
+		type = cavalry
+		home = 977
+	}
+
+	regiment = {
+		name= "1st Belgorod Regiment"
+		type = infantry
+		home = 1018
+	}
+
+}

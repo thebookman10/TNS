@@ -6,6 +6,7 @@ plurality = 0.1
 nationalvalue = nv_order
 literacy = 0.48
 civilized = yes
+oob = "BSQ_oob.txt"
 
 
 # Political reforms

@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Mongo"
+	location = 1992 #Basoko
+	regiment = {
+		name= "1st Basoko Regiment"
+		type = irregular
+		home = 1992
+	}
+
+	regiment = {
+		name= "1st Gemena Regiment"
+		type = irregular
+		home = 1995
+	}
+
+}

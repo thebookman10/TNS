@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Estonia"
+	location = 349 #Reval
+	regiment = {
+		name= "1st Reval Regiment"
+		type = infantry
+		home = 349
+	}
+
+	regiment = {
+		name= "1st Narva Regiment"
+		type = infantry
+		home = 350
+	}
+
+}

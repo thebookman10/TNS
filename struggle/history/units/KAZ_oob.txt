@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Kazakhstan"
+	location = 3463 #Bekbolat
+	regiment = {
+		name= "1st Bekbolat Regiment"
+		type = irregular
+		home = 3463
+	}
+
+	regiment = {
+		name= "1st Aqsu Regiment"
+		type = irregular
+		home = 3464
+	}
+
+}

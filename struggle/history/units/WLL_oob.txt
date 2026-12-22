@@ -1,0 +1,22 @@
+army = {
+	name = "Army of Wallonia"
+	location = 392 #Namur
+	regiment = {
+		name= "1st Namur Regiment"
+		type = infantry
+		home = 392
+	}
+
+	regiment = {
+		name= "1st Charleroi Regiment"
+		type = infantry
+		home = 394
+	}
+
+	regiment = {
+		name= "1st Vouziers Regiment"
+		type = cavalry
+		home = 3558
+	}
+
+}

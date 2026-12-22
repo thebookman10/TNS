@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Saeloun Jib"
+	location = 115 #Fort Benton
+	regiment = {
+		name= "1st Fort Benton Regiment"
+		type = irregular
+		home = 115
+	}
+
+	regiment = {
+		name= "1st Fort Van Buren Regiment"
+		type = irregular
+		home = 116
+	}
+
+}

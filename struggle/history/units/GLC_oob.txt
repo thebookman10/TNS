@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Galicia"
+	location = 474 #La Coruña
+	regiment = {
+		name= "1st La Coruña Regiment"
+		type = infantry
+		home = 474
+	}
+
+	regiment = {
+		name= "1st Oviedo Regiment"
+		type = infantry
+		home = 475
+	}
+
+}

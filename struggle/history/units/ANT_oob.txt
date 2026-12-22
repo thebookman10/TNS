@@ -1,0 +1,10 @@
+army = {
+	name = "Army of Del-Mogyr"
+	location = 3494 #Babadag
+	regiment = {
+		name= "1st Babadag Regiment"
+		type = infantry
+		home = 3494
+	}
+
+}

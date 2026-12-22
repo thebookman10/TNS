@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Luba"
+	location = 1989 #Munza
+	regiment = {
+		name= "1st Munza Regiment"
+		type = irregular
+		home = 1989
+	}
+
+	regiment = {
+		name= "1st Kindu Regiment"
+		type = irregular
+		home = 1990
+	}
+
+}

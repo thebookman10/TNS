@@ -1,0 +1,22 @@
+army = {
+	name = "Army of Novgorod"
+	location = 1003 #Novgorod
+	regiment = {
+		name= "1st Luga Regiment"
+		type = infantry
+		home = 996
+	}
+
+	regiment = {
+		name= "1st Novgorod Regiment"
+		type = infantry
+		home = 1003
+	}
+
+	regiment = {
+		name= "1st St Petersburg Regiment"
+		type = cavalry
+		home = 994
+	}
+
+}

@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Lunda"
+	location = 1988 #Mussumba
+	regiment = {
+		name= "1st Bunkeya Regiment"
+		type = irregular
+		home = 1987
+	}
+
+	regiment = {
+		name= "1st Mussumba Regiment"
+		type = irregular
+		home = 1988
+	}
+
+}

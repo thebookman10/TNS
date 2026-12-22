@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Georgia"
+	location = 1090 #Tblisi
+	regiment = {
+		name= "1st Tblisi Regiment"
+		type = infantry
+		home = 1090
+	}
+
+	regiment = {
+		name= "1st Gori Regiment"
+		type = infantry
+		home = 3291
+	}
+
+}

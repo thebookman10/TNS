@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Tirolo"
+	location = 612 #Innsbruck
+	regiment = {
+		name= "1st Cuira Regiment"
+		type = infantry
+		home = 611
+	}
+
+	regiment = {
+		name= "1st Innsbruck Regiment"
+		type = infantry
+		home = 612
+	}
+
+}

@@ -1,0 +1,28 @@
+army = {
+	name = "Army of Mordovia"
+	location = 3538 #Supaskar
+	regiment = {
+		name= "1st Supaskar Regiment"
+		type = infantry
+		home = 3538
+	}
+
+	regiment = {
+		name= "1st Sysran Regiment"
+		type = infantry
+		home = 3539
+	}
+
+	regiment = {
+		name= "1st Arzamas Regiment"
+		type = cavalry
+		home = 3537
+	}
+
+	regiment = {
+		name= "2nd Arzamas Regiment"
+		type = infantry
+		home = 3537
+	}
+
+}

@@ -1,0 +1,22 @@
+army = {
+	name = "Army of Java"
+	location = 1413 #Batavia
+	regiment = {
+		name= "1st Batavia Regiment"
+		type = irregular
+		home = 1413
+	}
+
+	regiment = {
+		name= "1st Bogor Regiment"
+		type = irregular
+		home = 1414
+	}
+
+	regiment = {
+		name= "1st Cirebon Regiment"
+		type = cavalry
+		home = 1415
+	}
+
+}

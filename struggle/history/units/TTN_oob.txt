@@ -1,0 +1,28 @@
+army = {
+	name = "Army of Tatistan"
+	location = 1052 #Derbent
+	regiment = {
+		name= "1st Derbent Regiment"
+		type = irregular
+		home = 1052
+	}
+
+	regiment = {
+		name= "1st Baku Regiment"
+		type = irregular
+		home = 1102
+	}
+
+	regiment = {
+		name= "1st Siyazen Regiment"
+		type = cavalry
+		home = 1103
+	}
+
+	regiment = {
+		name= "1st Lahij Regiment"
+		type = irregular
+		home = 3810
+	}
+
+}

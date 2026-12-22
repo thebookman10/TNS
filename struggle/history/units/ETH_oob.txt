@@ -1,0 +1,64 @@
+army = {
+	name = "Army of Ethiopia"
+	location = 1859 #Ankober
+	regiment = {
+		name= "1st Bonga Regiment"
+		type = irregular
+		home = 1862
+	}
+
+	regiment = {
+		name= "1st Aksum Regiment"
+		type = irregular
+		home = 1856
+	}
+
+	regiment = {
+		name= "1st Gonder Regiment"
+		type = cavalry
+		home = 1852
+	}
+
+	regiment = {
+		name= "1st Debre Tabor Regiment"
+		type = irregular
+		home = 1853
+	}
+
+	regiment = {
+		name= "1st Matamma Regiment"
+		type = irregular
+		home = 1854
+	}
+
+	regiment = {
+		name= "1st Debre Markos Regiment"
+		type = cavalry
+		home = 1855
+	}
+
+	regiment = {
+		name= "1st Jimma Regiment"
+		type = irregular
+		home = 1863
+	}
+
+	regiment = {
+		name= "1st Antalo Regiment"
+		type = irregular
+		home = 1857
+	}
+
+	regiment = {
+		name= "1st Harer Regiment"
+		type = cavalry
+		home = 1865
+	}
+
+	regiment = {
+		name= "1st Ankober Regiment"
+		type = irregular
+		home = 1859
+	}
+
+}

@@ -1,0 +1,22 @@
+army = {
+	name = "Army of Shizuyakuni"
+	location = 92 #Kullyspell
+	regiment = {
+		name= "1st Okanagan Regiment"
+		type = irregular
+		home = 20
+	}
+
+	regiment = {
+		name= "1st Kullyspell Regiment"
+		type = irregular
+		home = 92
+	}
+
+	regiment = {
+		name= "1st Rocky Mountain House Regiment"
+		type = cavalry
+		home = 26
+	}
+
+}

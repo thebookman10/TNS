@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Wiang Chhan"
+	location = 1347 #Lopburi
+	regiment = {
+		name= "1st Bangkok Regiment"
+		type = irregular
+		home = 1346
+	}
+
+	regiment = {
+		name= "1st Lopburi Regiment"
+		type = irregular
+		home = 1347
+	}
+
+}

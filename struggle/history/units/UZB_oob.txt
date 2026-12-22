@@ -1,0 +1,16 @@
+army = {
+	name = "Army of Uzbekistan"
+	location = 1192 #Nukus
+	regiment = {
+		name= "1st Nukus Regiment"
+		type = irregular
+		home = 1192
+	}
+
+	regiment = {
+		name= "1st Gurgench Regiment"
+		type = irregular
+		home = 1196
+	}
+
+}

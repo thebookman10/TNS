@@ -1,0 +1,170 @@
+army = {
+	name = "1st Army of Bangladesh"
+	location = 1251 #Calcutta
+	regiment = {
+		name= "1st Patna Regiment"
+		type = irregular
+		home = 1247
+	}
+
+	regiment = {
+		name= "1st Gaya Regiment"
+		type = irregular
+		home = 1248
+	}
+
+	regiment = {
+		name= "1st Calcutta Regiment"
+		type = cavalry
+		home = 1251
+	}
+
+	regiment = {
+		name= "1st Bardwan Regiment"
+		type = irregular
+		home = 1253
+	}
+
+	regiment = {
+		name= "1st Midnapur Regiment"
+		type = irregular
+		home = 3795
+	}
+
+	regiment = {
+		name= "1st Zafarabad Regiment"
+		type = cavalry
+		home = 3797
+	}
+
+	regiment = {
+		name= "1st Bankura Regiment"
+		type = irregular
+		home = 3804
+	}
+
+	regiment = {
+		name= "1st Dacca Regiment"
+		type = irregular
+		home = 1254
+	}
+
+	regiment = {
+		name= "1st Nasirabad Regiment"
+		type = cavalry
+		home = 3798
+	}
+
+}
+
+army = {
+	name = "2nd Army of Bangladesh"
+	location = 1250 #Bhagalpur
+	regiment = {
+		name= "1st Bhagalpur Regiment"
+		type = irregular
+		home = 1250
+	}
+
+	regiment = {
+		name= "1st Rajshahi Regiment"
+		type = irregular
+		home = 1255
+	}
+
+	regiment = {
+		name= "1st Rangpur Regiment"
+		type = cavalry
+		home = 3770
+	}
+
+	regiment = {
+		name= "1st Jessore Regiment"
+		type = irregular
+		home = 1256
+	}
+
+	regiment = {
+		name= "1st Shujabad Regiment"
+		type = irregular
+		home = 3792
+	}
+
+	regiment = {
+		name= "1st Saptagram Regiment"
+		type = cavalry
+		home = 3793
+	}
+
+	regiment = {
+		name= "1st Khulna Regiment"
+		type = irregular
+		home = 3794
+	}
+
+	regiment = {
+		name= "1st Faridpur Regiment"
+		type = irregular
+		home = 3796
+	}
+
+	regiment = {
+		name= "1st Bhalwa Regiment"
+		type = cavalry
+		home = 3783
+	}
+
+}
+
+army = {
+	name = "3rd Army of Bangladesh"
+	location = 1326 #Katmandu
+	regiment = {
+		name= "1st Raigarh Regiment"
+		type = irregular
+		home = 1282
+	}
+
+	regiment = {
+		name= "1st Kharswari Regiment"
+		type = irregular
+		home = 1249
+	}
+
+	regiment = {
+		name= "1st Kandynagar Regiment"
+		type = cavalry
+		home = 3787
+	}
+
+	regiment = {
+		name= "1st Daminkoh Regiment"
+		type = irregular
+		home = 3791
+	}
+
+	regiment = {
+		name= "1st Manabhum Regiment"
+		type = irregular
+		home = 3800
+	}
+
+	regiment = {
+		name= "1st Katmandu Regiment"
+		type = cavalry
+		home = 1326
+	}
+
+	regiment = {
+		name= "1st Janakpur Regiment"
+		type = irregular
+		home = 3762
+	}
+
+	regiment = {
+		name= "1st Biratnagar Regiment"
+		type = irregular
+		home = 3763
+	}
+
+}

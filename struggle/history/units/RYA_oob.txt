@@ -1,0 +1,34 @@
+army = {
+	name = "Army of Ryazan"
+	location = 1012 #Ryazan
+	regiment = {
+		name= "1st Ryazan Regiment"
+		type = infantry
+		home = 1012
+	}
+
+	regiment = {
+		name= "2nd Ryazan Regiment"
+		type = infantry
+		home = 1012
+	}
+
+	regiment = {
+		name= "1st Ivanovo Regiment"
+		type = cavalry
+		home = 1022
+	}
+
+	regiment = {
+		name= "1st Kassimov Regiment"
+		type = infantry
+		home = 3543
+	}
+
+	regiment = {
+		name= "1st Penza Regiment"
+		type = artillery
+		home = 1021
+	}
+
+}

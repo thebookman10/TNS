@@ -1,0 +1,64 @@
+army = {
+	name = "Army of Ksiestwo Pruskie"
+	location = 695 #Królewiec
+	regiment = {
+		name= "1st Elblag Regiment"
+		type = infantry
+		home = 693
+	}
+
+	regiment = {
+		name= "1st Olsztyn Regiment"
+		type = infantry
+		home = 696
+	}
+
+	regiment = {
+		name= "1st Darkaims Regiment"
+		type = cavalry
+		home = 3506
+	}
+
+	regiment = {
+		name= "1st Lynediws Regiment"
+		type = infantry
+		home = 3508
+	}
+
+	regiment = {
+		name= "1st Królewiec Regiment"
+		type = artillery
+		home = 695
+	}
+
+	regiment = {
+		name= "1st Bromberg Regiment"
+		type = infantry
+		home = 700
+	}
+
+	regiment = {
+		name= "1st Gniezno Regiment"
+		type = infantry
+		home = 701
+	}
+
+	regiment = {
+		name= "1st Grodno Regiment"
+		type = cavalry
+		home = 936
+	}
+
+	regiment = {
+		name= "1st Warsaw Regiment"
+		type = infantry
+		home = 706
+	}
+
+	regiment = {
+		name= "1st Brest-Litovsk Regiment"
+		type = infantry
+		home = 937
+	}
+
+}

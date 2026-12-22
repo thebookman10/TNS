@@ -1,0 +1,46 @@
+army = {
+	name = "Army of Xibei San Ma"
+	location = 1556 #Makhai
+	regiment = {
+		name= "1st Makhai Regiment"
+		type = irregular
+		home = 1556
+	}
+
+	regiment = {
+		name= "1st Xining Regiment"
+		type = irregular
+		home = 1557
+	}
+
+	regiment = {
+		name= "1st Kegudo Regiment"
+		type = cavalry
+		home = 1558
+	}
+
+	regiment = {
+		name= "1st Nangchen Regiment"
+		type = irregular
+		home = 3693
+	}
+
+	regiment = {
+		name= "1st Lingtsang Regiment"
+		type = irregular
+		home = 3695
+	}
+
+	regiment = {
+		name= "1st Ngolok Regiment"
+		type = cavalry
+		home = 3697
+	}
+
+	regiment = {
+		name= "1st Meu Regiment"
+		type = irregular
+		home = 3699
+	}
+
+}

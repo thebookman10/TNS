@@ -1,5 +1,38 @@
+army = {
+	name = "Army of Morocco"
+	location = 1680 #Fez
+	regiment = {
+		name= "1st Fez Regiment"
+		type = infantry
+		home = 1680
+	}
+
+	regiment = {
+		name= "1st Meknes Regiment"
+		type = infantry
+		home = 1682
+	}
+
+	regiment = {
+		name= "1st Taza Regiment"
+		type = cavalry
+		home = 1683
+	}
+
+	regiment = {
+		name= "1st Rabat Regiment"
+		type = infantry
+		home = 1685
+	}
+
+	regiment = {
+		name= "1st Marrakesh Regiment"
+		type = artillery
+		home = 1690
+	}
+
+}
+
 TUN = {
 	value = 100
 }
-
-

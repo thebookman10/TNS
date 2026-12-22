@@ -6,6 +6,7 @@ government = colonial_company
 plurality = 0.0
 nationalvalue = nv_tradition
 literacy = 0.01
+oob = "UYG_oob.txt"
 
 # Political reforms
 slavery = yes_slavery
