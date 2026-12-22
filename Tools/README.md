@@ -6,6 +6,9 @@ These are small scripts used for the Oct 2026 TNS audit. They need Python 3.10+ 
 |---|---|---|
 | `tns_audit.py` | Static checks. Covers brace balance, duplicate event/decision IDs, events called but never defined, missing localisation for countries, parties, decisions and events, UTF-8 files, and malformed CSV lines. | `python3 tns_audit.py path/to/struggle out_dir` → `out_dir/audit.txt` |
 | `tns_profile.py` | Performance profile. Counts polled vs triggered-only events, loop scopes in triggers, unfiltered decisions, starting pops and leaking vanilla files. Needs `audit_lib.py` next to it. | `python3 tns_profile.py path/to/struggle path/to/Victoria\ 2 profile.json` |
+| `tns_logic.py` | Logic checks. Finds conditions that contradict themselves, decisions that can be taken again and again, and triggered-only events nothing calls. | `MOD=path/to/struggle python3 tns_logic.py out.json` |
+| `tns_reach.py` | Works out which events and decisions can never fire from the 1836 start, and why. | `MOD=path/to/struggle python3 tns_reach.py` |
+| `tns_start_state.py` | Checks every 1836 country and province: armies, regiment homes, parties, upper houses, regions, pops and diplomacy. | `MOD=path/to/struggle python3 tns_start_state.py` |
 | `victorian_tools_report.js` | Runs the Victorian Tools (TGExtension) language server headless and writes its full-mod report as JSON. | See below |
 
 ## Running Victorian Tools headless
