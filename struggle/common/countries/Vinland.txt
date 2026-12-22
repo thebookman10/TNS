@@ -42,7 +42,7 @@ party = {
 }
 
 party = {
-	name = "VIN_reactionary_2"
+	name = "VIN_reactionary_3"
 	start_date = 1900.1.1
 	end_date = 2000.1.1
 
