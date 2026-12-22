@@ -85,7 +85,7 @@ army = {
 	regiment = {
 		name= "2.Fanteria di Linea"
 		type = infantry
-		home = 725
+		home = 3628
 	}
 
 	regiment = {
@@ -152,7 +152,7 @@ army = {
 	regiment = {
 		name= "2.Bersaglieri"
 		type = guard
-		home = 3606
+		home = 720
 	}
 }
 

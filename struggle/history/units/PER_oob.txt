@@ -38,7 +38,7 @@ army = {
 	regiment = {
 		name= "1. Zamburak"
 		type = artillery
-		home = 1147
+		home = 1108
 	}
 
 	regiment = {
@@ -55,7 +55,7 @@ army = {
 	regiment = {
 		name= "5. Nezam"
 		type = irregular
-		home = 1130
+		home = 1117
 	}
 
 	regiment = {
@@ -72,7 +72,7 @@ army = {
 	regiment = {
 		name= "2. Nezam"
 		type = infantry
-		home = 1116
+		home = 1122
 	}
 	
 	regiment = {

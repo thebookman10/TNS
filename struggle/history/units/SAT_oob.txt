@@ -31,7 +31,7 @@ army = {
 	regiment = {
 		name= "2.Satsuma"
 		type = irregular
-		home = 1661
+		home = 1664
 	}
 	regiment = {
 		name= "3.Satsuma"

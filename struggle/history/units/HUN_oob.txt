@@ -34,7 +34,7 @@ army = {
 	regiment = {
 		name= "cavalry 3"
 		type = cavalry
-		home = 978
+		home = 969
 	}
 
 	regiment = {

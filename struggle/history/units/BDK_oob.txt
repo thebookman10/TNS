@@ -19,7 +19,7 @@ army = {
 	regiment = {
 		name = "Horse Raiders"
 		type = cavalry
-		home = 1208
+		home = 1207
 	}
 }
 

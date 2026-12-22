@@ -21,7 +21,7 @@ army = {
 	regiment = {
 		name= "3. Brigade"
 		type = irregular
-		home = 1380
+		home = 1601
 	}
 
 	regiment = {
@@ -39,7 +39,7 @@ army = {
 	regiment = {
 		name= "6. Brigade"
 		type = irregular
-		home = 1372
+		home = 1601
 	}
 
 	regiment = {
@@ -57,7 +57,7 @@ army = {
 	regiment = {
 		name= "9. Brigade"
 		type = irregular
-		home = 1377
+		home = 1503
 	}
 
 }

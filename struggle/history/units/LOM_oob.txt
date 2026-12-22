@@ -110,7 +110,7 @@ army = {
 	regiment = {
 		name= "2.Carabinieri Reali"
 		type = cuirassier
-		home = 465
+		home = 725
 	}
 	
 	regiment = {

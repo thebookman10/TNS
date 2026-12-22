@@ -20,23 +20,23 @@ DAI = {
 
 army = {
 	name = "Royal Siamese Army"
-	location = 1346
+	location = 1603 #Puer
 	regiment = {
 		name= "1. Brigade"
 		type = irregular
-		home = 1346
+		home = 1603
 	}
 
 	regiment = {
 		name= "2. Brigade"
 		type = irregular
-		home = 1347
+		home = 1603
 	}
 
 	regiment = {
 		name= "3. Brigade"
 		type = irregular
-		home = 1348
+		home = 1356
 	}
 
 	regiment = {
@@ -48,31 +48,31 @@ army = {
 	regiment = {
 		name= "5. Brigade"
 		type = irregular
-		home = 1350
+		home = 1358
 	}
 
 	regiment = {
 		name= "6. Brigade"
 		type = irregular
-		home = 1351
+		home = 1372
 	}
 
 	regiment = {
 		name= "7. Brigade"
 		type = irregular
-		home = 1352
+		home = 1603
 	}
 
 	regiment = {
 		name= "8. Brigade"
 		type = irregular
-		home = 1353
+		home = 3720
 	}
 
 	regiment = {
 		name= "9. Brigade"
 		type = irregular
-		home = 1354
+		home = 3721
 	}
 
 }

@@ -17,22 +17,22 @@ army = {
 	regiment = {
 			name= "1. Divisão Gaucha"
 			type = irregular
-			home = 2463
+			home = 2344
 	}
 	regiment = {
 			name= "2. Divisão Gaucha"
 			type = irregular
-			home = 2463
+			home = 2345
 	}
 	regiment = {
 			name= "3. Divisão Gaucha"
 			type = irregular
-			home = 2463
+			home = 2346
 	}
 	regiment = {
 			name= "3. Divisão Gaucha"
 			type = irregular
-			home = 2463
+			home = 2347
 	}
 	regiment = {
 			name= "4. Divisão Gaucha"

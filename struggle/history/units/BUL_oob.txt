@@ -120,19 +120,19 @@ army = {
 	regiment = {
 		name= "2.1-ya Pekhotnaya Diviziya"
 		type = infantry
-		home = 978
+		home = 946
 	}
 
 	regiment = {
 		name= "2.2-ya Pekhotnaya Diviziya"
 		type = infantry
-		home = 978
+		home = 962
 	}
 
 	regiment = {
 		name= "2.3-ya Pekhotnaya Diviziya"
 		type = infantry
-		home = 355
+		home = 938
 	}
 
 	regiment = {

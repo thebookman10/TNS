@@ -42,43 +42,43 @@ army = {
 	regiment = {
 		name= "Negus' Guards"
 		type = irregular
-		home = 1859
+		home = 1836
 	}
 
 	regiment = {
 		name= "Negus' Horsemen"
 		type = cavalry
-		home = 1859
+		home = 1835
 	}
 
 	regiment = {
 		name= "1st Shewa Division"
 		type = irregular
-		home = 1859
+		home = 1833
 	}
 
 	regiment = {
 		name= "2nd Shewa Division"
 		type = irregular
-		home = 1859
+		home = 1766
 	}
 
 	regiment = {
 		name= "3rd Shewa Division"
 		type = irregular
-		home = 1859
+		home = 1834
 	}
 
 	regiment = {
 		name= "1st Hawassa Division"
 		type = irregular
-		home = 1860
+		home = 1837
 	}
 
 	regiment = {
 		name= "1st Aselia Division"
 		type = irregular
-		home = 1861
+		home = 1806
 	}
 
 }

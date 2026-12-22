@@ -36,7 +36,7 @@ army = {
 	regiment = {
 		name = "3.2-ya Gvardeiskaya Kavaleriiskaya Diviziya"
 		type = dragoon
-		home = 946
+		home = 360
 	}
 
 	regiment = {

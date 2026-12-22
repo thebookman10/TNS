@@ -139,7 +139,7 @@ army = {
 	regiment = {
 		name= "1. Pashtun Infantry"
 		type = infantry
-		home = 1218
+		home = 1237
 	}
 
 	regiment = {

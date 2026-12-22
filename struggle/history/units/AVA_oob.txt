@@ -135,19 +135,19 @@ army = {
 	regiment = {
 		name= "4th US Artillery"
 		type = artillery
-		home = 178
+		home = 243
 	}
 
 	regiment = {
 		name= "10th US Infantry"
 		type = infantry
-		home = 173
+		home = 215
 	}
 
 	regiment = {
 		name= "11th US Infantry"
 		type = infantry
-		home = 172
+		home = 217
 	}
 
 	regiment = {

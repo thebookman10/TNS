@@ -43,13 +43,13 @@ army = {
 	regiment = {
 		name= "2. Brigada de Infantería"
 		type = infantry
-		home = 509
+		home = 519
 	}
 
 	regiment = {
 		name= "3. Brigada de Infantería"
 		type = infantry
-		home = 513
+		home = 520
 	}
 
 	regiment = {
@@ -84,13 +84,13 @@ army = {
 	regiment = {
 		name= "4. Brigada de Infantería 'San Jorge'"
 		type = infantry
-		home = 498
+		home = 1877
 	}
 
 	regiment = {
 		name= "1. Brigada de Artillería"
 		type = artillery
-		home = 476
+		home = 3332
 	}
 	
 	regiment = {
@@ -119,31 +119,31 @@ army = {
 	regiment = {
 		name= "8. Brigada de Infantería"
 		type = infantry
-		home = 512
+		home = 3333
 	}
 
 	regiment = {
 		name= "9. Brigada de Infantería"
 		type = infantry
-		home = 514
+		home = 3334
 	}
 
 	regiment = {
 		name= "10. Brigada de Infantería"
 		type = infantry
-		home = 510
+		home = 481
 	}
 
 	regiment = {
 		name= "11. Brigada de Infantería"
 		type = infantry
-		home = 516
+		home = 482
 	}
 	
 	regiment = {
 		name= "12. Brigada de Infantería"
 		type = infantry
-		home = 515
+		home = 483
 	}
 }
 
@@ -154,7 +154,7 @@ army = {
 	regiment = {
 		name = "1. Brigada Colonial"
 		type = infantry
-		home = 474
+		home = 487
 	}
 	
 	regiment = {
@@ -166,19 +166,19 @@ army = {
 	regiment = {
 		name = "3. Brigada Colonial"
 		type = infantry
-		home = 475
+		home = 488
 	}
 	
 	regiment = {
 		name = "4. Brigada Colonial"
 		type = infantry
-		home = 1455
+		home = 495
 	}
 	
 	regiment = {
 		name = "5. Brigada Colonial"
 		type = hussar
-		home = 1463
+		home = 497
 	}
 }
 
@@ -230,7 +230,7 @@ army = {
 	regiment = {
 		name= "8. Brigada de Infantaria"
 		type = infantry
-		home = 527
+		home = 503
 	}
 	
 	regiment = {

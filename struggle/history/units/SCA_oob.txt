@@ -430,13 +430,13 @@ army = {
 
 army = {
 	name = "Pommern Armén"
-	location = 546
+	location = 334 #Malm
 	
 
 	regiment = {
 		name= "Södermanlands Regemente"
 		type = infantry
-		home = 547
+		home = 300
 	}
 
 	
@@ -446,7 +446,7 @@ army = {
 	regiment = {
 		name= "Västgöta Regemente"
 		type = artillery
-		home = 3855
+		home = 300
 	}
 
 
@@ -454,7 +454,7 @@ army = {
 	regiment = {
 		name= "Kronprinsens Husarregemente"
 		type = hussar
-		home = 679
+		home = 300
 	}
 
 	
@@ -1234,7 +1234,7 @@ army = {
 	regiment = {
 		name= "2nd Regiment Royal Artillery"
 		type = artillery
-		home = 994
+		home = 300
 	}
 	
 	regiment = {
@@ -1755,11 +1755,11 @@ army = {
 
 army = {
 	name = "Palembang Garnizoen"
-	location = 1399
+	location = 334 #Malm
 	regiment = {
 		name= "1e Infanterie Brigade"
 		type = infantry
-		home = 375
+		home = 300
 		}
 	}	
 

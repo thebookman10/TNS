@@ -55,12 +55,12 @@ army = {
 
 army = {
 	name = "Esercito di Romagna"
-	location = 741
+	location = 749 #Roma
 	
 	regiment = {
 		name= "3. Zuavi Pontifici - Sancti Pauli"
 		type = infantry
-		home = 741
+		home = 743
 	}
 }
 
