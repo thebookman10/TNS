@@ -103,7 +103,7 @@ political_decisions = {
 		picture = "inca_excavations"
 		potential = {
 			is_greater_power = yes
-			has_global_flag = machupicchu
+			has_global_flag = machu_picchu_discovered
 			NOT = { has_global_flag = andean_gold_found }
 			NOT = { owns = 2302 }
 			NOT = {
@@ -128,7 +128,7 @@ political_decisions = {
 	forced_inca_excavations = {
 		picture = "inca_excavations"
 		potential = {
-            has_global_flag = machupicchu
+            has_global_flag = machu_picchu_discovered
 			OR = {
 				owns = 2302
 				2302 = { owner = { vassal_of = THIS } }
