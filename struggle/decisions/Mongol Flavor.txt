@@ -32,7 +32,6 @@ political_decisions = {
 			SZC = { vassal_of = THIS }
 			XBI = { vassal_of = THIS }
 			MCK = { vassal_of = THIS }
-			IMG = { vassal_of = THIS }
 			}
 			}
 		allow = { 
@@ -82,7 +81,7 @@ political_decisions = {
 			KYR = { country_event = 50011 all_core = { add_core = MGL } }
 			ALT = { all_core = { add_core = MGL } }
 			UYG = { all_core = { add_core = MGL } }
-			ZIN = { all_core = { add_core = MGL } }
+			XIN = { all_core = { add_core = MGL } }
 			KML = { all_core = { add_core = MGL } }
  		   }
 	}
@@ -98,8 +97,7 @@ political_decisions = {
 		allow = { 
 			prestige = 50
 			literacy = 0.10
-			KYR = { exists = no }
-			owns = 1189
+			OR = { KYR = { vassal_of = THIS } owns = 1189 }
 			}
 
 		effect = { 
@@ -148,6 +146,7 @@ political_decisions = {
 			}
 		allow = { 
 			OR = { tag = KAZ tag = TKM tag = AKH }
+			TAR = { exists = no }
 			OR = { owns = 3435 3435 = { owner = { OR = { vassal_of = THIS in_sphere = THIS } } } }
 			OR = { owns = 1199 1199 = { owner = { OR = { vassal_of = THIS in_sphere = THIS } } } }
 			OR = { owns = 1036 1036 = { owner = { OR = { vassal_of = THIS in_sphere = THIS } } } }
@@ -182,7 +181,7 @@ political_decisions = {
 		effect = { 
 			set_country_flag = centralize_tatarstan
 			prestige = 25
-			all_core = { remove_core = KAZ remove_core = BUK remove_core = TKM remove_core = BDK remove_core = BDK remove_core = UKR remove_core = ALN }
+			all_core = { remove_core = KAZ remove_core = BUK remove_core = TKM remove_core = BDK remove_core = UKR remove_core = ALN }
  		   }
 	}
 #TATARSTAN EXPANSION 1
@@ -277,7 +276,7 @@ political_decisions = {
 			}
 
 		effect = { 
-			set_country_flag = chagatai_pakistan
+			set_country_flag = chagatai_hindustan
 			badboy = 15
 			prestige = 25
 			AWA = { all_core = { add_core = THIS } }
@@ -293,10 +292,11 @@ political_decisions = {
 		potential = {
 			tag = MGL
 			has_country_flag = push_into_central_asia
+			NOT = { has_country_flag = ilkhanate_war }
 			}
 		allow = { 
 			OR = { all_core = { OR = { owned_by = THIS owner = { in_sphere = THIS } owner = { vassal_of = THIS } } } }
-			NOT = { badboy = 18 }
+			NOT = { badboy = 0.6 }
 			}
 
 		effect = { 
@@ -311,6 +311,7 @@ political_decisions = {
 			}
 		allow = { 
 			owns = 1213
+			AFS = { exists = no }
 			}
 
 		effect = { 
@@ -513,6 +514,7 @@ political_decisions = {
 	third_japanese_invasion = {
 		potential = {
 			tag = MGL
+			NOT = { has_country_flag = third_japanese_invasion }
 			has_country_flag = ilkhanate_war
 			OR = { JAP = { exists = yes } TKG = { exists = yes } }
 			year = 1892
@@ -536,7 +538,7 @@ political_decisions = {
 			}
 		allow = { 
 			treasury = 100000
-			at_war = no
+			war = no
 			NOT = { ruling_party_ideology = reactionary }
 			}
 
@@ -553,13 +555,12 @@ political_decisions = {
 			tag = XBI
 			tag = GUI
 			tag = GNG
-			tag = GNG
 			tag = FJN
 			}
 			}
 		allow = { 
 			owns = 2221
-			at_war = no
+			war = no
 			KMT = { exists = no }
 			}
 
@@ -581,7 +582,7 @@ political_decisions = {
 			}
 		allow = { 
 			owns = 1612
-			at_war = no
+			war = no
 			CHI = { exists = no }
 			}
 
@@ -599,7 +600,7 @@ political_decisions = {
 			}
 		allow = { 
 			owns = 1612
-			at_war = no
+			war = no
 			}
 
 		effect = { 
@@ -618,8 +619,9 @@ political_decisions = {
 			}
 		allow = { 
 			owns = 1612
-			at_war = no
+			war = no
 			CHI = { exists = no }
+			QNG = { exists = no }
 			}
 
 		effect = { 

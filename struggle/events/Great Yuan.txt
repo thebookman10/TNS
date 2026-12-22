@@ -16,7 +16,7 @@ country_event = {
 	}
 	#Beijing must be reclaimed by 1845
 	option = {
-		name = "EVTOPTA40000"
+		name = "EVTOPTA50000"
 		country_event = 50037
 		prestige = 5
 		ai_chance = {
@@ -150,8 +150,8 @@ country_event = {
 		name = "EVTOPTA50005"
 		create_vassal = SZC
 		create_vassal = XBI
-		MCK = { capital = 1555 }
 		release_vassal = MCK
+		MCK = { capital = 1555 }
 		MCK = { government = autonomous_dependency }
 		SZC = { government = autonomous_dependency }
 		XBI = { government = autonomous_dependency }
@@ -278,8 +278,8 @@ country_event = {
 		name = "EVTOPTA50009"
 		add_accepted_culture = nanfaren
 		create_vassal = YNN
-		GUI = { capital = 1505 }
 		release_vassal = GUI
+		GUI = { capital = 1505 }
 		GUI = { government = autonomous_dependency }
 		YNN = { government = autonomous_dependency }
 		release_vassal = GNG
@@ -297,8 +297,6 @@ country_event = {
 	desc = "EVTDESC50010"
 	picture = "constantinople"
 	
-	fire_only_once = yes
-
 	is_triggered_only = yes
 
 	mean_time_to_happen = {
@@ -329,8 +327,6 @@ country_event = {
 	desc = "EVTDESC50011"
 	picture = "constantinople"
 	
-	fire_only_once = yes
-
 	is_triggered_only = yes
 
 	mean_time_to_happen = {
@@ -356,8 +352,6 @@ country_event = {
 	desc = "EVTDESC50012"
 	picture = "constantinople"
 	
-	fire_only_once = yes
-
 	is_triggered_only = yes
 
 	mean_time_to_happen = {
@@ -449,7 +443,6 @@ country_event = {
 		add_accepted_culture = manchu
 		add_accepted_culture = kazak
 		add_accepted_culture = tatar
-		add_accepted_culture = beifaren
 		add_accepted_culture = gelupga
 	}
 }
@@ -460,8 +453,6 @@ country_event = {
 	desc = "EVTDESC50015"
 	picture = "constantinople"
 	
-	fire_only_once = yes
-
 	is_triggered_only = yes
 
 	mean_time_to_happen = {
@@ -525,8 +516,8 @@ country_event = {
 		KOR_1627 = { add_core = TNT }
 		release_vassal = TNT 
 		TNT = { government = autonomous_dependency }
-		KOR = { capital = 1632 }
 		release_vassal = KOR
+		KOR = { capital = 1632 }
 		KOR = { civilized = no }
 	}
 }
@@ -541,6 +532,7 @@ country_event = {
 
 	trigger = {
 		tag = MGL
+		war = no
 		KOR = { exists = yes }
 		has_country_flag = kor_war_mongolia
 		NOT = { OR = { owns = 1620
@@ -633,8 +625,6 @@ country_event = {
 	desc = "EVTDESC50020"
 	picture = "constantinople"
 	
-	fire_only_once = yes
-
 	is_triggered_only = yes
 
 	mean_time_to_happen = {
@@ -719,7 +709,7 @@ country_event = {
 	#The Vassal Spam
 	option = {
 		name = "EVTOPTA50022"
-		any_owned = { limit = { is_core = YNN secede_province = YNN } }
+		any_owned = { limit = { is_core = YNN } secede_province = YNN }
 		ALT = { all_core = { remove_core = ALT } }
 		DAI_1369 = { add_core = ALT }
 		release_vassal = ALT
@@ -767,8 +757,6 @@ country_event = {
 	desc = "EVTDESC50024"
 	picture = "constantinople"
 	
-	fire_only_once = yes
-
 	is_triggered_only = yes
 	mean_time_to_happen = {
 		days = 1
@@ -822,8 +810,8 @@ country_event = {
 		BDK = { all_core = { add_core = TAR } }
 		UKR = { all_core = { add_core = TAR } }
 		ALN = { all_core = { add_core = TAR } }
-		TAR = { capital = 1199 }
 		release_vassal = TAR
+		TAR = { capital = 1199 }
 		TAR = { government = autonomous_dependency }
 			}
 }
@@ -834,8 +822,6 @@ country_event = {
 	desc = "EVTDESC50026"
 	picture = "constantinople"
 	
-	fire_only_once = yes
-
 	is_triggered_only = yes
 	mean_time_to_happen = {
 		days = 1
@@ -862,8 +848,6 @@ country_event = {
 	desc = "EVTDESC50027"
 	picture = "constantinople"
 	
-	fire_only_once = yes
-
 	is_triggered_only = yes
 	mean_time_to_happen = {
 		days = 1
@@ -980,7 +964,7 @@ country_event = {
 	#Free tech - more artillery integration and small arms supply chains
 	option = {
 		name = "EVTOPTA50031"
-		activate_technology = amy_decision_making
+		activate_technology = army_decision_making
 		activate_technology = iron_breech_loaded_artillery
 		activate_technology = medicine
 		activate_technology = early_railroad
@@ -1097,7 +1081,7 @@ country_event = {
 		activate_technology = integral_rail_system
 		activate_technology = inorganic_chemistry
 		activate_technology = organic_chemistry
-		activate_technology = compound_steam_engine
+		activate_technology = compound_steam_engines
 		activate_technology = steam_turbine
 		activate_technology = combustion_engine
 			}
@@ -1192,9 +1176,9 @@ country_event = {
 #################################################
 #THE PROSPEROUS MANDATE - 1904
 country_event = {
-	id = 50040
-	title = "EVTNAME50040" 
-	desc = "EVTDESC50040"
+	id = 50084
+	title = "EVTNAME50084"
+	desc = "EVTDESC50084"
 	picture = "constantinople"
 	
 	trigger = { 
@@ -1210,7 +1194,7 @@ country_event = {
 	}
 	#Prospering mandate, the fields are well-tilled and the empire is functioning
 	option = {
-		name = "EVTOPTA50040"
+		name = "EVTOPTA50084"
 		prestige = 5
 		country_event = 50041
 			}
@@ -1372,7 +1356,6 @@ country_event = {
 	picture = "constantinople"
 	
 	is_triggered_only = yes
-	fire_only_once = yes
 	mean_time_to_happen = {
 		days = 1
 	}
@@ -1430,12 +1413,12 @@ country_event = {
 		JAP_1660 = { add_core = XIN }
 		JAP_1665 = { add_core = KML }
 		JAP_1088 = { add_core = UYG }
-		XIN = { government = autonomous_dependency capital = 1660 add_accepted_culture = japanese }
-		KML = { government = autonomous_dependency capital = 1665 add_accepted_culture = japanese }
-		UYG = { government = autonomous_dependency capital = 1088 add_accepted_culture = japanese }
 		release_vassal = XIN
 		release_vassal = KML
 		release_vassal = UYG
+		XIN = { government = autonomous_dependency capital = 1660 add_accepted_culture = japanese }
+		KML = { government = autonomous_dependency capital = 1665 add_accepted_culture = japanese }
+		UYG = { government = autonomous_dependency capital = 1088 add_accepted_culture = japanese }
 		JAP_1640 = { add_core = CHO }
 		JAP_1655 = { add_core = CHO }
 		release_vassal = CHO
@@ -1626,7 +1609,6 @@ country_event = {
 	is_triggered_only = yes
 	fire_only_once = yes
 	mean_time_to_happen = { days = 1 }
-	is_triggered_only = yes
 	#Traditionalists already alienated by dropping of divine sanction, alienated further by mongolization process
 	option = {
 		name = "EVTOPTA50056"
@@ -1644,7 +1626,6 @@ country_event = {
 	is_triggered_only = yes
 	fire_only_once = yes
 	mean_time_to_happen = { days = 1 }
-	is_triggered_only = yes
 	#Westernizers no longer care for divine sanction - KMT gains support rapidly
 	option = {
 		name = "EVTOPTA50057"
@@ -1729,7 +1710,7 @@ country_event = {
 		release_vassal = YNN
 		any_country = { limit = { OR = { tag = SZC tag = XBI tag = YNN } government = autonomous_dependency } government = presidential_dictatorship }
 		change_tag_no_core_switch = KMT
-		MGL = { country_event = 50060 }
+		CHI = { country_event = 50060 }
 		CHI = { all_core = { add_core = KMT } }
 		}
 }
@@ -1761,7 +1742,7 @@ country_event = {
 		release = IMG
 		change_tag_no_core_switch = IMG
 		IMG = { government = absolute_monarchy }
-		MGL = { country_event = 50061 }
+		CHI = { country_event = 50061 }
 		}
 }
 #KOREA BREAKS AWAY - THE THREE VASSALS BREAK OFF AND ENTER CIVIL WAR
@@ -1934,10 +1915,10 @@ country_event = {
 		CHI_1559 = { add_core = SXI }
 		CHI_1572 = { add_core = SXI }
 		CHI_1510 = { add_core = SXI }
-		HUI = { government = presidential_dictatorship capital = 1477 }
-		SXI = { government = proletarian_dictatorship capital = 1572 }
 		release = HUI
 		release = SXI
+		HUI = { government = presidential_dictatorship capital = 1477 }
+		SXI = { government = proletarian_dictatorship capital = 1572 }
 		any_owned = { limit = { is_core = CHI } add_core = HUI }
 		any_owned = { limit = { is_core = CHI } add_core = SXI }
 		IMG = { country_event = 50068 }
@@ -1954,10 +1935,10 @@ country_event = {
 		CHI_1559 = { add_core = SXI }
 		CHI_1572 = { add_core = SXI }
 		CHI_1510 = { add_core = SXI }
-		HUI = { government = presidential_dictatorship capital = 1477 }
-		SXI = { government = proletarian_dictatorship capital = 1572 }
 		release = HUI
 		release = SXI
+		HUI = { government = presidential_dictatorship capital = 1477 }
+		SXI = { government = proletarian_dictatorship capital = 1572 }
 		any_owned = { limit = { is_core = CHI } add_core = HUI }
 		any_owned = { limit = { is_core = CHI } add_core = SXI }
 		IMG = { country_event = 50068 }
@@ -1975,10 +1956,10 @@ country_event = {
 		CHI_1559 = { add_core = SXI }
 		CHI_1572 = { add_core = SXI }
 		CHI_1510 = { add_core = SXI }
-		HUI = { government = presidential_dictatorship capital = 1477 }
-		SXI = { government = proletarian_dictatorship capital = 1572 }
 		release = HUI
 		release = SXI
+		HUI = { government = presidential_dictatorship capital = 1477 }
+		SXI = { government = proletarian_dictatorship capital = 1572 }
 		any_owned = { limit = { is_core = CHI } add_core = HUI }
 		any_owned = { limit = { is_core = CHI } add_core = SXI }
 		IMG = { country_event = 50068 }
@@ -1996,7 +1977,7 @@ country_event = {
 	fire_only_once = yes
 	#The Shanxi believe inner mongolia to still belong to china itself
 	option = {
-		name = "EVTOPTA50067"
+		name = "EVTOPTA50068"
 		any_owned = { limit = { is_core = MCK } secede_province = MCK }
 		any_owned = { limit = { is_core = CHI } add_core = SXI secede_province = SXI }
 		SXI = { casus_belli = { target = IMG type = make_puppet months = 10 } }
@@ -2097,7 +2078,7 @@ country_event = {
 	fire_only_once = yes
 	#China takes a hardcore confederal structure under the communists, alienates the Han
 	option = {
-		name = "EVTOPTA50069"
+		name = "EVTOPTA50070"
 		government = proletarian_dictatorship
 		add_accepted_culture = hakka
 		remove_accepted_culture = nanfaren
@@ -2112,7 +2093,7 @@ country_event = {
 		}
 	#Moderation is Key
 	option = {
-		name = "EVTOPTB50069"
+		name = "EVTOPTB50070"
 		government = democracy
 		any_owned = { limit = { is_core = HUI } secede_province = HUI }
 		any_owned = { limit = { is_core = SXI } secede_province = SXI }
@@ -2432,7 +2413,6 @@ country_event = {
 	picture = "constantinople"
 	
 	mean_time_to_happen = { days = 10 }
-	fire_only_once = yes
 	trigger = {
 		tag = MGL
 		has_country_flag = mongol_tech_1

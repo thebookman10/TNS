@@ -1358,10 +1358,6 @@ the_bonnie_blue_flag = {
 }
 
 ##### WORKPLACE EVENTS #####
-silk_famine = {
-	farm_rgo_eff = -0.5
-	icon = 14
-}
 
 blood_and_iron_mine = {
 	mine_rgo_eff = 0.5
@@ -2799,12 +2795,6 @@ emergency_tax_measures2 = {
 
 ###HP's Persia minimod Modifiers
 
-silver_age = {
-	tax_efficiency = 0.01
-	diplomatic_points_modifier = 0.1
-	research_points_modifier = 0.1
-	icon = 5
-}
 
 ################
 # GOTT MIT UNS #
@@ -3077,13 +3067,6 @@ the_eight_banners = {
 	icon = 16
 }
 
-taiping_draft = {
-	land_organisation = -0.1
-	org_regain = -0.1
-	mobilisation_size = 0.15
-	prestige = -0.02
-	icon = 18
-}
 
 taiping_losing_boost = {
 	land_unit_start_experience = 15
@@ -3362,6 +3345,7 @@ egyptian_famine = {
 maharlika_war_debts = {
 	tax_efficiency = -0.15
 	max_tax = -0.25
+}
 collapsing_mandate = {
 	administrative_efficiency_modifier = -0.2
 	pop_militancy_modifier = 0.05
