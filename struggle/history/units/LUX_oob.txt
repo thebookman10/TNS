@@ -5,73 +5,73 @@ army = {
 	regiment = {
 		name= "1.Küniclijke Garte"
 		type = guard
-		home = 425
+		home = 381
 	}
 
 	regiment = {
 		name= "2.Küniclijke Garte"
 		type = guard
-		home = 426
+		home = 381
 	}
 
 	regiment = {
 		name= "3.Küniclijke Garte"
 		type = guard
-		home = 427
+		home = 387
 	}
 
 	regiment = {
 		name= "4.Küniclijke Garte"
 		type = guard
-		home = 2570
+		home = 378
 	}
 
 	regiment = {
 		name= "5.Küniclijke Garte"
 		type = guard
-		home = 425
+		home = 379
 	}
 	
 	regiment = {
 		name= "1. Kavalerie Divisjen"
 		type = hussar
-		home = 436
+		home = 380
 	}
 	
 	regiment = {
 		name= "2. Kavalerie Divisjen"
 		type = hussar
-		home = 439
+		home = 381
 	}
 	
 	regiment = {
 		name= "1. Infanterije Divisjen"
 		type = infantry
-		home = 438
+		home = 387
 	}
 
 	regiment = {
 		name= "2. Infanterije Divisjen"
 		type = infantry
-		home = 408
+		home = 390
 	}
 
 	regiment = {
 		name= "3. Infanterije Divisjen"
 		type = infantry
-		home = 406
+		home = 391
 	}
 	
 	regiment = {
 		name= "1. Artillerije Divisjen"
 		type = artillery
-		home = 425
+		home = 396
 	}
 	
 	regiment = {
 		name= "2. Artillerije Divisjen"
 		type = artillery
-		home = 440
+		home = 3372
 	}
 }
 
@@ -105,7 +105,7 @@ army = {
 	regiment = {
 		name= "5.Küniclijke Garte"
 		type = guard
-		home = 425
+		home = 378
 	}
 	
 	regiment = {

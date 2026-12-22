@@ -76,13 +76,13 @@ army = {
 	regiment = {
 		name= "2nd VA Rifles"
 		type = infantry
-		home = 212
+		home = 188
 	}
 
 	regiment = {
 		name= "2nd TX Rifles"
 		type = infantry
-		home = 133
+		home = 195
 	}
 
 	regiment = {
@@ -149,13 +149,13 @@ army = {
 	regiment = {
 		name= "3rd VA Rifles"
 		type = infantry
-		home = 215
+		home = 188
 	}
 
 	regiment = {
 		name= "4th VA Rifles"
 		type = infantry
-		home = 213
+		home = 195
 	}
 
 	regiment = {
@@ -167,19 +167,19 @@ army = {
 	regiment = {
 		name= "1st LA Rifles"
 		type = infantry
-		home = 139
+		home = 201
 	}
 	
 	regiment = {
 		name= "1st TX Cavalry"
 		type = dragoon
-		home = 132
+		home = 188
 	}
 
 	regiment = {
 		name= "1st AR Rifles"
 		type = infantry
-		home = 143
+		home = 195
 	}
 
 	regiment = {

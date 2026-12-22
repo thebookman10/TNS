@@ -46,7 +46,7 @@ army = {
 	regiment = {
 		name= "2. Kgl. Bayer. Infanteriebrigade"
 		type = infantry
-		home = 592
+		home = 613
 	}
 
 	regiment = {

@@ -177,13 +177,13 @@ army = {
 	regiment = {
 		name= "III. Linieninfanteriebrigade"
 		type = infantry
-		home = 554
+		home = 369
 	}
 
 	regiment = {
 		name= "I. Pionierbrigade"
 		type = engineer
-		home = 577
+		home = 548
 	}
 
 	regiment = {
@@ -233,7 +233,7 @@ army = {
 	regiment = {
 		name= "XIII. Linieninfanteriebrigade"
 		type = infantry
-		home = 636
+		home = 584
 	}
 
 	regiment = {

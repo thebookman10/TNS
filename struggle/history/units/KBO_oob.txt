@@ -77,13 +77,13 @@ army = {
 	regiment = {
 		name= "4. Fulbe"
 		type = cavalry
-		home = 1950
+		home = 1815
 	}
 
 	regiment = {
 		name= "5. Fulbe"
 		type = irregular
-		home = 1942
+		home = 1808
 	}
 
 	regiment = {

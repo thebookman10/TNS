@@ -11,7 +11,7 @@ army = {
 	regiment = {
 		name= "9. Brigada de Infantería"
 		type = infantry
-		home = 514
+		home = 509
 	}
 
 	regiment = {
@@ -29,6 +29,6 @@ army = {
 	regiment = {
 		name= "12. Brigada de Infantería"
 		type = infantry
-		home = 515
+		home = 513
 	}
 }

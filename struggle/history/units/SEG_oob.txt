@@ -55,7 +55,7 @@ army = {
 regiment = {
 		name= "Guards of Segu"	
 		type = irregular
-		home = 1800
+		home = 1797
 	}
 }
 

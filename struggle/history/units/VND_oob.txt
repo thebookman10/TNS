@@ -1,6 +1,6 @@
 army = {
 	name = "Ejército del Norte"
-	location = 510
+	location = 498 #Barcelona
 	
 	regiment = {
 		name= "4. Brigada de Infantería 'San Jorge'"
@@ -11,24 +11,24 @@ army = {
 	regiment = {
 		name= "1. Brigada de Artillería"
 		type = artillery
-		home = 476
+		home = 461
 	}
 	
 	regiment = {
 		name= "5. Brigada de Infantería"
 		type = infantry
-		home = 482
+		home = 463
 	}
 	
 	regiment = {
 		name= "6. Brigada de Infantería 'La Granja'"
 		type = infantry
-		home = 483
+		home = 3252
 	}
 
 	regiment = {
 		name= "7. Brigada de Infantería"
 		type = infantry
-		home = 497
+		home = 461
 	}
 }

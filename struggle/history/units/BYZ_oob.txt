@@ -4,7 +4,7 @@ army = {
 	regiment = {
 		name= "1. Piyade Alayi"
 		type = infantry
-		home = 861
+		home = 3472
 	}
 
 	regiment = {
@@ -115,11 +115,11 @@ leader = {
 
 army = {
 	name = "Army of the Prince-Bishop"
-	location = 2583
+	location = 860 #Kostantiniye
 	regiment = {
 		name= "1st Montenegrin Infantry"
 		type = infantry
-		home = 2583
+		home = 3472
 	}
 }
 
@@ -131,19 +131,19 @@ army = {
 	regiment = {
 		name= "1.1. Division"
 		type = infantry
-		home = 668
+		home = 3472
 	}
 
 	regiment = {
 		name= "2.1. Division"
 		type = infantry
-		home = 666
+		home = 805
 	}
 
 	regiment = {
 		name= "3.1. Division"
 		type = infantry
-		home = 665
+		home = 807
 	}
 
 	regiment = {
@@ -155,19 +155,19 @@ army = {
 	regiment = {
 		name= "1.2. Division"
 		type = infantry
-		home = 667
+		home = 834
 	}
 
 	regiment = {
 		name= "2.2. Division"
 		type = infantry
-		home = 669
+		home = 851
 	}
 
 	regiment = {
 		name= "3.2. Division"
 		type = infantry
-		home = 664
+		home = 3472
 	}
 
 	
@@ -293,7 +293,7 @@ army = {
 	regiment = {
 		name= "2nd Wallachia Infantry"
 		type = infantry
-		home = 3564
+		home = 3477
 	}
 
 	regiment = {

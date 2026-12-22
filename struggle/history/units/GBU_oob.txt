@@ -26,13 +26,13 @@ regiment = {
 		name= "Mansaba's Guards"
 		type = irregular
 	
-home = 1878	}
+home = 1788 }
 
 
 regiment = {
 		name= "Mande Warriors"	
 		type = irregular
-	home = 1792
+	home = 1788
 	}
 }
 

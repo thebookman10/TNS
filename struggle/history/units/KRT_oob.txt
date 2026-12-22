@@ -419,19 +419,19 @@ army = {
 	regiment = {
 		name= "1.1ra división de infantería"
 		type = infantry
-		home = 2344
+		home = 2339
 	}
 
 	regiment = {
 		name= "2.1ra división de infantería"
 		type = infantry
-		home = 2347
+		home = 2339
 	}
 
 	regiment = {
 		name= "3.1ra división de infantería"
 		type = infantry
-		home = 2345
+		home = 2339
 	}
 
 }
@@ -463,12 +463,12 @@ army = {
 	regiment = {
 			name= "4. Divis?o Gaucha"
 			type = cavalry
-			home = 2466
+			home = 2339
 	}
 	regiment = {
 			name= "5. Divis?o Gaucha"
 			type = cavalry
-			home = 2467
+			home = 2339
 	}
 }
 

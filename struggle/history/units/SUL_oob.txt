@@ -4,10 +4,10 @@ NET = { value = 50 }
 
 army = {
 	name = "Royal army of Sulu"
-	location = 1464
+	location = 1396 #Api
 	regiment = {
 		name= "The Sultan's Elite"
 		type = irregular
-		home = 1464	}
+		home = 1396 }
 }
 

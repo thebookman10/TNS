@@ -33,29 +33,29 @@ leader = {
 
 army = {
 	name = "Esercito Melfitano"
-	location = 744
+	location = 3602 #Melfi
 	regiment = {
 		name= "1. Fanteria di Linea"
 		type = infantry
-		home = 744
+		home = 753
 	}
 
 	regiment = {
 		name= "2. Fanteria di Linea"
 		type = infantry
-		home = 745
+		home = 756
 	}
 
 	regiment = {
 		name= "3. Fanteria di Linea"
 		type = infantry
-		home = 748
+		home = 757
 	}
 
 	regiment = {
 		name= "1. Guardia Civica"
 		type = infantry
-		home = 747
+		home = 758
 	}
 }
 

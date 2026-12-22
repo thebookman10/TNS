@@ -87,7 +87,7 @@ army = {
 
 	name = "Accra Garrison"
 
-	location = 1907
+	location = 1911 #Kintampo
 	regiment = {
 
 		name= "Asantehene's Guards"
@@ -95,7 +95,7 @@ army = {
 	type = irregular
 
 
-		home = 1907
+		home = 1910
 	}
 
 
@@ -106,7 +106,7 @@ army = {
 	type = irregular
 
 	
-	home = 1907
+	home = 1911
 	}
 
 }
